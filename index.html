@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Montres | L'Excellence Horlogère</title>
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <header id="navbar">
+        <nav class="nav-container">
+            <div class="logo">ELITE MONTRES</div>
+            <ul class="nav-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#maison">La Maison</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-dark">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content reveal">
+                <p class="subtitle">La quête de la perfection</p>
+                <h1 class="title">L'Éternité au Poignet</h1>
+                <p class="description">Découvrez une sélection exclusive des garde-temps les plus prestigieux au monde. Rolex, Richard Mille, Patek Philippe, l'apogée du luxe.</p>
+                <a href="#collections" class="btn btn-primary">Explorer les Collections</a>
+            </div>
+            <div class="scroll-indicator">
+                <span>Découvrir</span>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <!-- Brands/Collections Section -->
+        <section id="collections" class="collections section-light">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Chefs-d'Œuvre Horlogers</h2>
+                    <p class="section-subtitle">Chaque pièce de notre collection est méticuleusement sélectionnée pour représenter l'art absolu de la haute horlogerie.</p>
+                </div>
+
+                <div class="brands-showcase">
+                    <!-- Rolex -->
+                    <div class="brand-item reveal-stagger">
+                        <div class="brand-image-wrapper">
+                            <img src="assets/rolex.png" alt="Rolex Submariner" class="parallax-img">
+                        </div>
+                        <div class="brand-info">
+                            <h3>Rolex</h3>
+                            <p>L'excellence couronnée. Des montres légendaires alliant fiabilité absolue et prestige intemporel. Forgées pour les profondeurs comme pour les sommets.</p>
+                            <a href="#" class="btn-link">Découvrir Rolex &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Richard Mille -->
+                    <div class="brand-item reveal-stagger reverse">
+                        <div class="brand-image-wrapper">
+                            <img src="assets/richard_mille.png" alt="Richard Mille Squelette" class="parallax-img">
+                        </div>
+                        <div class="brand-info">
+                            <h3>Richard Mille</h3>
+                            <p>Une machine de course au poignet. Des matériaux révolutionnaires et une architecture squelettée extrême offrant une identité visuelle sans pareil, l'avant-garde absolue.</p>
+                            <a href="#" class="btn-link">Découvrir Richard Mille &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Patek Philippe -->
+                    <div class="brand-item reveal-stagger">
+                        <div class="brand-image-wrapper">
+                            <img src="assets/patek.png" alt="Patek Philippe Complication" class="parallax-img">
+                        </div>
+                        <div class="brand-info">
+                            <h3>Patek Philippe</h3>
+                            <p>L'élégance suprême. « Jamais vous ne posséderez complètement une Patek Philippe. Vous en serez juste le gardien pour les générations futures. » Le patrimoine horloger genevois.</p>
+                            <a href="#" class="btn-link">Découvrir Patek Philippe &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Maison Section -->
+        <section id="maison" class="maison section-dark">
+            <div class="container dual-col">
+                <div class="maison-content reveal">
+                    <h2>L'Art de la Haute Horlogerie</h2>
+                    <p>Depuis plus de cinq décennies, Elite Montres s'impose comme le sanctuaire des collectionneurs avertis et des passionnés de mécanique fine.</p>
+                    <p>Nous ne vendons pas simplement des montres ; nous transmettons un héritage de précision, d'innovation et d'artisanat exquis.</p>
+                    <a href="#contact" class="btn btn-outline">Notre Histoire</a>
+                </div>
+                <div class="maison-visual reveal-stagger">
+                    <div class="decorative-square"></div>
+                    <img src="assets/hero.png" alt="Mouvement Mécanique" class="zoom-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter / Contact -->
+        <section id="contact" class="contact section-light">
+            <div class="container contact-container reveal">
+                <div class="contact-text">
+                    <h2>Accédez à l'Exclusivité</h2>
+                    <p>Inscrivez-vous pour recevoir nos invitations privées et être informé en avant-première des acquisitions rares.</p>
+                </div>
+                <form class="luxury-form">
+                    <div class="input-group">
+                        <input type="email" placeholder="Votre adresse email" required>
+                        <button type="submit" class="btn btn-primary dark">S'inscrire</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>ELITE MONTRES</h3>
+                <p>Distributeur Officiel de Prestige.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Découvrir</h4>
+                <a href="#collections">Rolex</a>
+                <a href="#collections">Richard Mille</a>
+                <a href="#collections">Patek Philippe</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Services</h4>
+                <a href="#">Boutique Paris</a>
+                <a href="#">Service Client</a>
+                <a href="#">Entretien & Réparation</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Elite Montres. Tous droits réservés.</p>
+            <div class="legal">
+                <a href="#">Mentions Légales</a>
+                <a href="#">Politique de Confidentialité</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
